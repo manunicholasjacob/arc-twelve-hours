@@ -1,0 +1,4 @@
+ref 1.0 {'logged': (0.6602317903106261, 0.9176933310197235), 'half_median': 0.5972181305691944, 'double_median': 0.8552787883199482, 'reversed_share': 1.0, 'orders': 100}
+ref 0.0 {'logged': (0.9255319148936171, 0.8961430420099106), 'half_median': 0.9257289204097715, 'double_median': 0.8769656528036417, 'reversed_share': 0.15, 'orders': 100}
+cmp 1.0 {'logged': (0.5676958261863922, 0.9411663807890223), 'half_median': 0.6161508194689718, 'double_median': 0.8810357798441215, 'reversed_share': 0.96, 'orders': 100}
+cmp 0.0 {'logged': (0.9365079365079365, 0.87458408334697), 'half_median': 0.9365079365079365, 'double_median': 0.8880120547646322, 'reversed_share': 0.11, 'orders': 100}

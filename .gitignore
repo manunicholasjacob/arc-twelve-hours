@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+data/arc-agi_evaluation_solutions.json

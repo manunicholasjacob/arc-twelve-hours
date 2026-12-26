@@ -1,0 +1,5 @@
+{"key": "0934a4d8", "pass": 0, "rank": 0, "order": 0, "error": "ValueError: Your setup doesn't support bf16/gpu. You need Ampere+ GPU with cuda>=11.0"}
+{"key": "135a2760", "pass": 0, "rank": 0, "order": 1, "error": "ValueError: Your setup doesn't support bf16/gpu. You need Ampere+ GPU with cuda>=11.0"}
+{"key": "136b0064", "pass": 0, "rank": 0, "order": 2, "error": "ValueError: Your setup doesn't support bf16/gpu. You need Ampere+ GPU with cuda>=11.0"}
+{"key": "13e47133", "pass": 0, "rank": 0, "order": 3, "error": "ValueError: Your setup doesn't support bf16/gpu. You need Ampere+ GPU with cuda>=11.0"}
+{"rank": 0, "queue_left_at_exit": 118, "tasks_served": 3, "worker_seconds": 6.22}

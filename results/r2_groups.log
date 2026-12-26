@@ -1,0 +1,18 @@
+ref schedule {250: 1, 300: 1, 350: 1, 400: 1, 450: 2, 500: 2, 550: 3, 600: 3} all8 0.935 beats median 7.0 fa lead 1.17
+  250: logged g 22.67 best 18.83 nom 17.83 | mean g 21.07 best 18.38 fa 19.72 | win 0.980 H1rate 0.000
+  300: logged g 27.00 best 23.50 nom 19.33 | mean g 25.43 best 22.30 fa 23.53 | win 1.000 H1rate 0.295
+  350: logged g 27.00 best 24.00 nom 21.83 | mean g 27.00 best 23.79 fa 25.58 | win 0.995 H1rate 0.905
+  400: logged g 27.00 best 25.50 nom 24.17 | mean g 27.00 best 25.26 fa 27.90 | win 0.990 H1rate 0.980
+  450: logged g 27.50 best 26.83 nom 25.50 | mean g 27.50 best 25.96 fa 27.86 | win 0.960 H1rate 0.950
+  500: logged g 27.50 best 28.00 nom 27.33 | mean g 27.50 best 27.66 fa 28.85 | win 0.385 H1rate 0.960
+  550: logged g 32.00 best 32.33 nom 31.33 | mean g 31.98 best 29.27 fa 29.66 | win 1.000 H1rate 0.655
+  600: logged g 32.00 best 31.33 nom 31.33 | mean g 32.00 best 31.27 fa 30.13 | win 0.990 H1rate 0.995
+cmp schedule {250: 1, 300: 1, 350: 1, 400: 1, 450: 2, 500: 2, 550: 3, 600: 3} all8 0.92 beats median 6.0 fa lead 1.36
+  250: logged g 25.17 best 21.50 nom 17.33 | mean g 23.01 best 20.62 fa 22.07 | win 0.955 H1rate 0.000
+  300: logged g 29.50 best 24.50 nom 20.83 | mean g 27.75 best 24.62 fa 26.49 | win 1.000 H1rate 0.980
+  350: logged g 29.50 best 25.50 nom 21.83 | mean g 29.50 best 26.18 fa 28.07 | win 1.000 H1rate 0.995
+  400: logged g 29.50 best 26.50 nom 24.83 | mean g 29.50 best 26.70 fa 28.91 | win 1.000 H1rate 0.770
+  450: logged g 29.50 best 27.50 nom 26.50 | mean g 29.50 best 28.33 fa 30.83 | win 0.955 H1rate 0.985
+  500: logged g 29.50 best 29.33 nom 27.83 | mean g 29.50 best 30.01 fa 31.39 | win 0.310 H1rate 0.965
+  550: logged g 32.50 best 31.33 nom 30.33 | mean g 32.50 best 31.55 fa 31.96 | win 0.920 H1rate 0.910
+  600: logged g 32.50 best 32.83 nom 32.83 | mean g 32.50 best 33.37 fa 32.54 | win 0.020 H1rate 1.000

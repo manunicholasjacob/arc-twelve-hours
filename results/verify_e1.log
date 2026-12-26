@@ -1,0 +1,10 @@
+s=250: nominal 17.83/76 controller 12.67/117 critical 11.83 best 18.83  MATCH
+s=300: nominal 19.33/81 controller 22.00/120 critical 21.00 best 23.50  MATCH
+s=350: nominal 21.83/89 controller 23.50/120 critical 23.50 best 24.00  MATCH
+s=400: nominal 24.17/93 controller 24.50/120 critical 25.50 best 25.50  MATCH
+s=450: nominal 25.50/99 controller 24.50/120 critical 26.00 best 26.83  MATCH
+s=500: nominal 27.33/105 controller 26.33/120 critical 27.83 best 28.00  MATCH
+s=550: nominal 31.33/112 controller 28.33/120 critical 28.33 best 32.33  MATCH
+s=600: nominal 31.33/120 controller 28.33/120 critical 31.33 best 31.33  MATCH
+all match
+uncapped credit 31.33
