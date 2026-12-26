@@ -26,6 +26,7 @@ GRID = "#d9d9de"
 RED = "#c2352b"
 BLUE = "#2f5d8a"
 GREY = "#8a8a94"
+DARK = "#3f3f48"
 
 
 def style(ax):
@@ -174,7 +175,7 @@ def fig_where_time_goes(trace_path, out):
 
     share_bad = 100 * tot[~hit].sum() / tot.sum()
     task_bad = 100 * (~hit).mean()
-    a2.barh([1, 0], [task_bad, share_bad], color=[GREY, RED], height=0.55)
+    a2.barh([1, 0], [task_bad, share_bad], color=DARK, height=0.55)
     a2.set_yticks([0, 1])
     a2.set_yticklabels(["share of wall clock", "share of tasks"], fontsize=9.5)
     a2.set_xlabel("% for tasks that never produce a correct candidate", fontsize=10, color=INK)

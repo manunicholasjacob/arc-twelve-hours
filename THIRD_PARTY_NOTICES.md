@@ -27,7 +27,9 @@ this release does, under the Apache 2.0 terms above.
 
 - Model checkpoint `sorokin/qwen3_4b_grids15_sft139` (Kaggle, Apache 2.0; base model Qwen3-4B,
   Apache 2.0). The notebooks mount it from Kaggle.
-- ARC-AGI-2 tasks and solutions. Get them from github.com/arcprize/ARC-AGI-2 (Apache 2.0, ARC Prize
-  Foundation). The traces, the symbolic profiles and `data/reference_submission.json` contain task
-  ids, grid hashes and shapes, scores and correctness flags, not grids. `DATASHEET.md` says how the
-  hashes are made and what they let a reader confirm.
+- ARC-AGI-2 tasks and solutions (Apache 2.0, ARC Prize Foundation). The data here follow the files of
+  the Kaggle competition arc-prize-2026-arc-agi-2; github.com/arcprize/ARC-AGI-2 holds the same 120
+  evaluation tasks with five fewer test outputs (see `README.md`). The traces, the symbolic profiles
+  and `data/reference_submission.json` contain task ids, grid hashes and shapes, scores and
+  correctness flags, not grids. `DATASHEET.md` says how the hashes are made and what they let a
+  reader confirm.

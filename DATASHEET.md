@@ -4,7 +4,7 @@
 
 Instrumented runs of the NVARC solution to ARC Prize 2025 (Qwen3-4B grid model, per-task LoRA
 test-time training, augmented depth-first decoding, augmentation re-scoring, vote) on the 120 public
-ARC-AGI-2 evaluation tasks, plus a training-budget ladder and a symbolic-solver profile.
+ARC-AGI-2 evaluation tasks (the Kaggle competition files, 172 test outputs; see `README.md`), plus a training-budget ladder and a symbolic-solver profile.
 
 | file | what | records |
 |---|---|---|
@@ -80,7 +80,7 @@ output has 16.
 ## Licence, hosting, maintenance
 
 Data and code written for the project: MIT-0. NVARC-derived files: Apache 2.0. Hosted on GitHub
-(manunicholasjacob/arc-twelve-hours) with an archival copy on Zenodo (10.5281/zenodo.25664152);
+(manunicholasjacob/arc-twelve-hours) with an archival copy on Zenodo (10.5281/zenodo.25664151);
 maintained by the author.
 Contact: repository issues.
 

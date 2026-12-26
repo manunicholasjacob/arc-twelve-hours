@@ -148,6 +148,10 @@ def main():
     M["symPenalty"] = fmt(100 * np.median(pen), 1)
     M["symPenaltyLo"] = fmt(100 * np.percentile(pen, 2.5), 1)
     M["symPenaltyHi"] = fmt(100 * np.percentile(pen, 97.5), 1)
+    ten = [r for r in th["rows"] if abs(r["B"] / th["total"] - 0.1) < 1e-6][0]
+    M["symPenaltyFile"] = fmt(100 * (1 - ten["v_167"] / ten["v_best"]), 1)
+    loose = R("symbolic_e1_shares.json")["e1_shares"]
+    M["symLooseHalf"], M["symLooseDouble"] = fmt(loose["half_median"]), fmt(loose["double_median"])
     M["symRPredMean"] = fmt(np.mean([r["r_pred"] for r in th["rows"]]))
     M["symRMeasMean"] = fmt(np.mean([r["r_meas"] for r in th["rows"]]))
 
@@ -216,8 +220,8 @@ def main():
     M["subFileCredit"] = fmt(r1["submission_file_credit"]) if r1.get("submission_file_credit") is not None else "not checked"
     ro = r1["robust"]
     M["hOneCmp"], M["hFourCmp"] = ro["compete_logged"][0], ro["compete_logged"][1]
-    M["hOneRefOrders"] = fmt(100 * ro["reference_random200"]["h1_ge6"], 0)
-    M["hOneCmpOrders"] = fmt(100 * ro["compete_random200"]["h1_ge6"], 0)
+    M["hOneRefOrders"] = fmt(100 * ro["reference_random200"]["h1_ge6"], 1)
+    M["hOneCmpOrders"] = fmt(100 * ro["compete_random200"]["h1_ge6"], 1)
     M["hTwoRefOrders"] = fmt(100 * ro["reference_random200"]["h2_reversed"], 1)
     M["hTwoCmpOrders"] = fmt(100 * ro["compete_random200"]["h2_reversed"], 0)
     M["eOneHalfCmp"], M["eOneDoubleCmp"] = fmt(ro["compete_logged"][2]), fmt(ro["compete_logged"][3])
@@ -235,7 +239,7 @@ def main():
          f"second run, logged order & {ro['compete_logged'][0]} & {ro['compete_logged'][1]} & reversed ({ro['compete_logged'][2]:.2f} vs {ro['compete_logged'][3]:.2f}) \\\\"]
     for lab, key in (("reference, 200 random orders", "reference_random200"), ("second run, 200 random orders", "compete_random200")):
         v = ro[key]
-        t.append(f"{lab} & median {v['h1_median']:.0f}; $\\geq 6$ in {100*v['h1_ge6']:.0f}\\% & median {v['h4_median']:.0f} & reversed in {100*v['h2_reversed']:.1f}\\% \\\\")
+        t.append(f"{lab} & median {v['h1_median']:.0f}; $\\geq 6$ in {100*v['h1_ge6']:.1f}\\% & median {v['h4_median']:.0f} & reversed in {100*v['h2_reversed']:.1f}\\% \\\\")
     FLr = R("r2.json")["floor"]
     for run, lab in (("ref", "reference"), ("cmp", "second run")):
         v = FLr[f"{run}_1.0"]
