@@ -1,7 +1,7 @@
 # Where the Twelve Hours Go: trace, replay and analysis
 
-Data and code for "Where the Twelve Hours Go: A Pre-registered Trace Study of Test-Time Compute
-Under a Hard Deadline on ARC-AGI-2" (Manu Nicholas Jacob, 2026). Code under MIT-0 except the NVARC
+Data and code for "Lower Caps, Higher Costs: Replaying Per-Task
+Time Limits for a Solver That Trains at Test Time" (Manu Nicholas Jacob, 2026). Code under MIT-0 except the NVARC
 files listed in `THIRD_PARTY_NOTICES.md` (Apache 2.0). Data description: `DATASHEET.md`.
 
 Scores on the public evaluation split are the author's own, computed from the published solutions,
