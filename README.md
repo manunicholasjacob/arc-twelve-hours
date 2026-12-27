@@ -45,6 +45,7 @@ attempts are matched to outputs by position, and 31.67 if they are matched to th
     python src/r2_analyses.py boot          #   paired bootstraps against the 1.67 cap (2000 resamples)
     python src/r2_analyses.py grid          #   H1 on coarser and finer ratio grids
     python src/verify_r2.py                 # independent re-implementation of the r2 logged-order numbers
+    python src/deadline_run_check.py        # replay against the four-hour run that hit its deadline
     python src/grid_hash.py                 # check the stored hashes against the published solutions
     python src/make_numbers.py --out OUT    # every number and table in the paper
     python src/figures_llm.py --sweep data/ttt_sweep.jsonl --trace data/reference_full_trace.json --outdir OUT
@@ -83,6 +84,14 @@ Deviations, also listed in the paper's appendix:
 Hosted at github.com/manunicholasjacob/arc-twelve-hours, with an archival copy on Zenodo
 (all versions: doi.org/10.5281/zenodo.25664151). Questions and corrections: open an issue on the
 repository. The author maintains it.
+
+## Changes in 1.0.2
+
+- `data/deadline_run_trace.json` and `data/deadline_run_queue_order.json` added: an August 2026 run of the same
+  configuration with a four-hour limit. It reached its deadline after 87 of 120 tasks.
+- `src/deadline_run_check.py` and `results/deadline_run_check.json` added: that run compared with replays of the two full
+  traces. The comparison was made after E1 and is exploratory.
+- No other data file changed.
 
 ## Changes in 1.0.1
 

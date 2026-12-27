@@ -6,8 +6,8 @@ authors:
   - family-names: Jacob
     given-names: Manu Nicholas
     orcid: "https://orcid.org/0009-0007-6589-6572"
-version: 1.0.1
-date-released: 2026-12-26
+version: 1.0.2
+date-released: 2026-12-27
 doi: 10.5281/zenodo.25664151
 repository-code: "https://github.com/manunicholasjacob/arc-twelve-hours"
 license: MIT-0

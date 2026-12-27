@@ -10,6 +10,7 @@ ARC-AGI-2 evaluation tasks (the Kaggle competition files, 172 test outputs; see 
 |---|---|---|
 | `reference_full_trace.json` | reference run, Kaggle L4x4, Aug 2026, deployed vote (kgmon) | 120 tasks |
 | `compete_trace.json` | second run, same configuration; probmul vote applied after decoding | 120 tasks |
+| `deadline_run_trace.json` | earlier run, same configuration, four-hour limit, stopped at its deadline | 87 tasks |
 | `staged_full_trace.json` | staged screening run (probe bug on multi-output tasks, see paper) | 120 tasks |
 | `*_queue_order.json` | queue order used by each run (task-file key order) | 120 ids |
 | `ttt_sweep.jsonl` | training ladder, Colab A100, 16 to 256 samples, one decode group | 21 tasks x 5 |

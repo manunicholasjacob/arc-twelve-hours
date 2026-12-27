@@ -1,0 +1,36 @@
+{
+ "observed": {
+  "served": 87,
+  "credit": 26.333333333333332
+ },
+ "worker_deadlines_s": [
+  13629.6072,
+  13629.81761904762,
+  13589.941363636362,
+  13551.580526315789
+ ],
+ "reference": {
+  "batches_that_end": {
+   "served": 90,
+   "credit": 25.333333333333332,
+   "equal_credit_of_87_served": 80
+  },
+  "batches_that_start": {
+   "served": 90,
+   "credit": 26.333333333333332,
+   "equal_credit_of_87_served": 79
+  }
+ },
+ "second": {
+  "batches_that_end": {
+   "served": 89,
+   "credit": 25.833333333333332,
+   "equal_credit_of_87_served": 79
+  },
+  "batches_that_start": {
+   "served": 89,
+   "credit": 25.833333333333332,
+   "equal_credit_of_87_served": 79
+  }
+ }
+}
