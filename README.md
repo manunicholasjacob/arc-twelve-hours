@@ -90,7 +90,7 @@ repository. The author maintains it.
 - `data/deadline_run_trace.json` and `data/deadline_run_queue_order.json` added: an August 2026 run of the same
   configuration with a four-hour limit. It reached its deadline after 87 of 120 tasks.
 - `src/deadline_run_check.py` and `results/deadline_run_check.json` added: that run compared with replays of the two full
-  traces. The comparison was made after E1 and is exploratory.
+  traces, with and without a deadline. The comparison was made after E1 and is exploratory.
 - No other data file changed.
 
 ## Changes in 1.0.1

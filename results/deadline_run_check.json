@@ -1,7 +1,12 @@
 {
  "observed": {
   "served": 87,
-  "credit": 26.333333333333332
+  "credit": 26.333333333333332,
+  "stopped": {
+   "complete": 77,
+   "task_timeout": 6,
+   "global_deadline": 4
+  }
  },
  "worker_deadlines_s": [
   13629.6072,
@@ -19,6 +24,9 @@
    "served": 90,
    "credit": 26.333333333333332,
    "equal_credit_of_87_served": 79
+  },
+  "no_deadline": {
+   "equal_credit_of_87_served": 79
   }
  },
  "second": {
@@ -31,6 +39,9 @@
    "served": 89,
    "credit": 25.833333333333332,
    "equal_credit_of_87_served": 79
+  },
+  "no_deadline": {
+   "equal_credit_of_87_served": 78
   }
  }
 }
